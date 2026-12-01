@@ -1,9 +1,8 @@
 import random
-
+# Welcome banner
 print("Welcome to RPS Championship")
+# initialize player and computer score
 
-player_score = 0
-computer_score = 0
 
 while True:
     user_option = input(
@@ -20,7 +19,7 @@ while True:
 
     print("Invalid! Choose between 1 and 3")
 
-
+# Computer choice
 choices_list = ["Rock", "Paper", "Scissors"]
 
 computer_choice = random.choice(choices_list)
